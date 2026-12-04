@@ -3,7 +3,7 @@
   <p align="center"><strong>Artificial Endocrine System for Language Models</strong><br/>A minimal simulated hormone layer that makes chatting with AI models more pleasant.</p>
   <p align="center">
     <a href="https://github.com/houtanmarzi-cpu/lovotic-pilot"><img src="https://img.shields.io/github/stars/houtanmarzi-cpu/lovotic-pilot?style=social" alt="GitHub stars"></a>
-    <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
+    <a href="License"><img src="https://img.shields.io/badge/License-All%20Rights%20Reserved-red.svg" alt="License: All Rights Reserved"></a>
   </p>
 </p>
 
@@ -12,10 +12,17 @@
 | English | README.md |
 | فارسی | [README.fa.md](README.fa.md) |
 
-> ⭐ **Support:** These codes are free and written with a lot of effort and creativity. If you find this useful, please support me with a star — that one star is what keeps me going.
+> ⭐ **Support:** These codes are written with a lot of effort and creativity. If you find this useful, please support me with a star — that one star is what keeps me going.
+
+## What is LOVOTIC?
+
+LOVOTIC is a simulated artificial endocrine layer for language models. In plain words: it gives a text-only AI a hormone-like inner state — five variables standing in for dopamine, serotonin, oxytocin, endorphin and cortisol — that rise and fall with what happens in the conversation, and the model's tone follows that state. It warms up, cools down, gets attached, and gets used to repetition, instead of answering every message in the same flat tone.
+
+It was built for AI companions: the point is to make chatting with an AI feel more alive and more pleasant. It is a computational proxy only — numbers moving on a scale, not feelings, and no consciousness is claimed. Pilot 0.3 is the public version.
 
 ## Table of contents
 
+- [What is LOVOTIC?](#what-is-lovotic)
 - [What is this?](#what-is-this)
 - [How it works](#how-it-works)
 - [Quick start](#quick-start)
@@ -84,7 +91,7 @@ A few months ago, the company Lovotics designed something similar; this version 
 
 ## License
 
-MIT — see the [LICENSE](LICENSE) file.
+All Rights Reserved — see the [License](License) file. No part of this work may be used, copied, modified, distributed, or published without prior written permission from the copyright holder.
 
 ## Full prompt
 
